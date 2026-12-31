@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preload" as="image" href="sertifikat.png">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -56,7 +57,6 @@
                     <img id="nav-logo" src="https://placehold.co/96x96/1E3A8A/FFFFFF?text=SIJ" onerror="this.src='https://placehold.co/96x96/1E3A8A/FFFFFF?text=SIJ'" alt="Logo Sekolah" class="w-10 h-10 rounded-xl object-contain border border-slate-200 bg-white p-1">
                     <div class="leading-tight">
                         <p id="nav-school-name" class="font-display font-extrabold text-sm sm:text-base text-edu-900">Sekolah Islam Jayawinata</p>
-                        <!-- Deskripsi jenjang di bawah logo / nama sekolah -->
                         <p class="text-[11px] text-slate-500 font-medium">
                             <span class="font-bold text-edu-700">Pra Sekolah • TK • SD • SMP</span> • SPMB <span id="nav-tahun">2026/2027</span>
                         </p>
@@ -87,7 +87,6 @@
 
         <!-- ==================== VIEW: HOME ==================== -->
         <section id="view-home" class="app-view">
-            <!-- Hero -->
             <div class="bg-gradient-to-br from-edu-900 via-edu-800 to-blue-700 text-white">
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 grid lg:grid-cols-12 gap-8 items-center">
                     <div class="lg:col-span-7 space-y-5">
@@ -96,7 +95,6 @@
                             Terakreditasi A+ • Sistem Penerimaan Murid Baru <span id="hero-tahun">2026/2027</span>
                         </span>
 
-                        <!-- PILIHAN JENJANG -->
                         <div class="flex flex-wrap gap-2">
                             <button type="button" onclick="app.setJenjang('Pra Sekolah')" data-jenjang-btn="Pra Sekolah" class="jenjang-tab px-4 py-2 rounded-xl text-xs font-bold bg-white/15 hover:bg-white/25 border border-white/30 text-white">Pra Sekolah</button>
                             <button type="button" onclick="app.setJenjang('TK')" data-jenjang-btn="TK" class="jenjang-tab px-4 py-2 rounded-xl text-xs font-bold bg-white/15 hover:bg-white/25 border border-white/30 text-white">TK</button>
@@ -111,7 +109,6 @@
                             Layanan pendaftaran online resmi yang mudah, transparan, dan terpercaya untuk jenjang <strong>Pra Sekolah, TK, SD, dan SMP</strong> di <span id="hero-kota">Kota Tangerang</span>. Pantau status verifikasi, perbaikan berkas, dan cetak bukti resmi langsung dari rumah.
                         </p>
 
-                        <!-- DESKRIPSI JENJANG AKTIF DI BAWAH LOGO/TEKS -->
                         <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-4 max-w-2xl">
                             <p class="text-[11px] uppercase tracking-widest text-amber-200 font-bold mb-1">Jenjang Aktif Dipilih</p>
                             <p id="hero-jenjang-desc" class="text-sm text-white font-semibold leading-relaxed">
@@ -129,7 +126,6 @@
                         </div>
                     </div>
 
-                    <!-- Jadwal & Statistik -->
                     <div class="lg:col-span-5 bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 space-y-4 shadow-xl">
                         <h3 class="font-display font-bold text-base flex items-center gap-2">
                             <i class="fa-regular fa-calendar-check text-amber-300"></i> Jadwal &amp; Statistik Kunjungan
@@ -153,7 +149,6 @@
             </div>
 
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
-                <!-- Penghargaan -->
                 <div>
                     <div class="text-center max-w-2xl mx-auto mb-6">
                         <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold mb-2">
@@ -164,7 +159,7 @@
                     <div class="relative bg-gradient-to-br from-amber-200 via-amber-400 to-edu-800 p-1 rounded-3xl shadow-xl max-w-4xl mx-auto">
                         <div class="bg-white rounded-[22px] p-6 sm:p-8 flex flex-col md:flex-row items-center gap-6">
                             <div onclick="app.openCertificateModal()" class="w-full md:w-56 shrink-0 rounded-2xl bg-gradient-to-br from-edu-900 to-edu-700 text-white p-4 text-center cursor-pointer hover:opacity-95 transition shadow-md border border-amber-300/60">
-                                <img id="home-cert-thumb" src="" alt="Foto Sertifikat" class="hidden w-full h-32 object-cover rounded-xl mb-2 border border-white/30">
+                                <img id="home-cert-thumb" src="sertifikat.png" alt="Foto Sertifikat" class="hidden w-full h-32 object-cover rounded-xl mb-2 border border-white/30">
                                 <div id="home-cert-icon" class="py-4">
                                     <i class="fa-solid fa-award text-5xl text-amber-300 mb-2"></i>
                                     <p class="text-[11px] font-bold tracking-widest uppercase text-edu-100">Kemendikdasmen</p>
@@ -192,7 +187,6 @@
                     </div>
                 </div>
 
-                <!-- Jalur Penerimaan -->
                 <div>
                     <div class="text-center max-w-2xl mx-auto mb-8">
                         <h2 class="font-display text-2xl sm:text-3xl font-bold text-slate-900">Jalur Penerimaan Murid Baru</h2>
@@ -201,7 +195,6 @@
                     <div id="info-tracks-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
                 </div>
 
-                <!-- Persyaratan & Kontak -->
                 <div class="grid md:grid-cols-2 gap-6">
                     <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
                         <h3 class="font-display font-bold text-lg text-edu-900 mb-4 flex items-center gap-2">
@@ -451,7 +444,6 @@
                     <button onclick="app.switchAdminTab('users')" id="tab-btn-users" data-admintab="users" class="admin-tab-btn px-4 py-2 rounded-xl text-xs font-bold bg-white border text-slate-700">Kelola Akun</button>
                 </div>
 
-                <!-- OVERVIEW -->
                 <div id="admintab-overview" class="admin-tab-panel space-y-6">
                     <div class="grid grid-cols-2 lg:grid-cols-6 gap-3">
                         <div class="bg-white p-4 rounded-2xl border"><p class="text-xs text-slate-500">Total Pendaftar</p><p id="stat-total" class="font-display text-2xl font-extrabold">0</p></div>
@@ -462,7 +454,6 @@
                         <div class="bg-indigo-50 p-4 rounded-2xl border border-indigo-200"><p class="text-xs text-indigo-800">Hari Ini</p><p id="stat-visitors-today" class="font-display text-2xl font-extrabold text-indigo-700">0</p></div>
                     </div>
 
-                    <!-- Filter Jenjang di overview -->
                     <div class="bg-white p-4 rounded-2xl border border-slate-200 flex flex-wrap items-center gap-3">
                         <span class="text-xs font-bold text-slate-600">Pilih Jenjang:</span>
                         <button onclick="app.setOverviewJenjang('all')" data-ovjenjang="all" class="ov-jenjang-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-edu-900 text-white">Semua</button>
@@ -500,7 +491,6 @@
                     </div>
                 </div>
 
-                <!-- APPLICANTS -->
                 <div id="admintab-applicants" class="admin-tab-panel hidden space-y-4">
                     <div class="bg-white p-4 rounded-2xl border border-slate-200 flex flex-wrap gap-3 items-center justify-between">
                         <div class="flex flex-wrap gap-2 flex-1">
@@ -554,7 +544,6 @@
                     </div>
                 </div>
 
-                <!-- SETTINGS -->
                 <div id="admintab-settings" class="admin-tab-panel hidden">
                     <form onsubmit="app.saveSettings(event)" class="bg-white rounded-3xl p-6 border border-slate-200 space-y-5">
                         <h3 class="font-display font-bold text-lg text-edu-900 border-b pb-2">Pengaturan Identitas &amp; Jadwal Sekolah</h3>
@@ -611,7 +600,6 @@
                     </form>
                 </div>
 
-                <!-- LOGS -->
                 <div id="admintab-logs" class="admin-tab-panel hidden bg-white rounded-3xl p-5 border border-slate-200 overflow-x-auto">
                     <h3 class="font-display font-bold text-base text-edu-900 mb-3">Audit Log Aktivitas Panitia</h3>
                     <table class="w-full text-left text-xs">
@@ -620,7 +608,6 @@
                     </table>
                 </div>
 
-                <!-- USERS -->
                 <div id="admintab-users" class="admin-tab-panel hidden space-y-4">
                     <form onsubmit="app.addUser(event)" class="bg-white p-5 rounded-3xl border border-slate-200 grid sm:grid-cols-4 gap-3 items-end">
                         <div><label class="text-xs font-bold">Username</label><input type="text" id="new-user-username" required class="w-full rounded-xl border px-3 py-2 text-xs mt-1"></div>
@@ -669,7 +656,7 @@
                 <button onclick="app.closeCertificateModal()" class="w-8 h-8 rounded-full hover:bg-white/15 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
             </div>
             <div class="p-6 sm:p-8 bg-gradient-to-br from-amber-50/40 via-white to-edu-50/40 space-y-5">
-                <img id="modal-cert-image" src="" alt="Foto Sertifikat Asli" class="hidden w-full rounded-2xl border-2 border-amber-300 shadow-md">
+                <img id="modal-cert-image" src="sertifikat.png" alt="Foto Sertifikat Asli" class="w-full rounded-2xl border-2 border-amber-300 shadow-md">
                 <div class="border-4 border-double border-amber-500 rounded-2xl p-6 sm:p-8 bg-white text-center space-y-4 shadow-inner">
                     <div>
                         <span class="text-xs font-extrabold uppercase tracking-widest text-edu-800">Kemendikdasmen • BPMP Banten</span>
@@ -716,6 +703,8 @@
             AUDIT: 'spmb_v5_audit'
         };
 
+        const CERT_FALLBACK = 'sertifikat.png';
+
         const JENJANG_LIST = ['Pra Sekolah', 'TK', 'SD', 'SMP', 'Inklusi'];
         const JENJANG_DESC = {
             'Pra Sekolah': 'Program pengenalan bermain sambil belajar untuk usia dini (2–4 tahun), fokus pembiasaan adab, motorik, dan kemandirian awal.',
@@ -733,7 +722,7 @@
             tglBuka: '2026-01-01',
             tglTutup: '2026-12-31',
             logo: 'https://placehold.co/160x160/1E3A8A/FFFFFF?text=SIJ',
-            certificateImage: '',
+            certificateImage: CERT_FALLBACK,
             kuota: {
                 Zonasi: 40,
                 Prestasi: 20,
@@ -774,6 +763,9 @@
         class SPMBApp {
             constructor() {
                 this.config = { ...DEFAULT_CONFIG, ...safeParse(localStorage.getItem(KEYS.CONFIG), {}) };
+                if (!this.config.certificateImage || this.config.certificateImage.trim() === '') {
+                    this.config.certificateImage = CERT_FALLBACK;
+                }
                 this.applicants = safeParse(localStorage.getItem(KEYS.APPLICANTS), []);
                 this.visitors = safeParse(localStorage.getItem(KEYS.VISITORS), { total: 0, today: 0, lastDate: '' });
                 this.users = safeParse(localStorage.getItem(KEYS.USERS), DEFAULT_USERS.slice());
@@ -871,6 +863,7 @@
                     onSnapshot(doc(this.db, 'artifacts', this.appId, 'public', 'data', 'settings', 'school'), (snap) => {
                         if (snap.exists()) {
                             this.config = { ...DEFAULT_CONFIG, ...snap.data() };
+                            if (!this.config.certificateImage) this.config.certificateImage = CERT_FALLBACK;
                             this.persistLocal(); this.renderAll();
                         }
                     }, () => {});
@@ -936,17 +929,30 @@
                 setTxt('hero-total-visitors', (this.visitors.total || 0).toLocaleString('id-ID'));
                 setTxt('hero-today-visitors', (this.visitors.today || 0).toLocaleString('id-ID'));
 
+                // --- Sertifikat: prioritas unggahan admin → fallback sertifikat.png ---
+                const certSrc = (s.certificateImage && s.certificateImage.trim() !== '')
+                    ? s.certificateImage
+                    : CERT_FALLBACK;
                 const thumb = document.getElementById('home-cert-thumb');
                 const icon = document.getElementById('home-cert-icon');
                 const modalImg = document.getElementById('modal-cert-image');
-                if (s.certificateImage) {
-                    if (thumb) { thumb.src = s.certificateImage; thumb.classList.remove('hidden'); }
-                    if (icon) icon.classList.add('hidden');
-                    if (modalImg) { modalImg.src = s.certificateImage; modalImg.classList.remove('hidden'); }
-                } else {
-                    if (thumb) thumb.classList.add('hidden');
-                    if (icon) icon.classList.remove('hidden');
-                    if (modalImg) modalImg.classList.add('hidden');
+
+                if (thumb) {
+                    thumb.src = certSrc;
+                    thumb.classList.remove('hidden');
+                    thumb.onerror = () => {
+                        thumb.onerror = null;
+                        thumb.src = CERT_FALLBACK;
+                    };
+                }
+                if (icon) icon.classList.add('hidden');
+                if (modalImg) {
+                    modalImg.src = certSrc;
+                    modalImg.classList.remove('hidden');
+                    modalImg.onerror = () => {
+                        modalImg.onerror = null;
+                        modalImg.src = CERT_FALLBACK;
+                    };
                 }
 
                 const trackGrid = document.getElementById('info-tracks-grid');
@@ -1505,7 +1511,7 @@
                     tglBuka: document.getElementById('set-tgl-buka').value,
                     tglTutup: document.getElementById('set-tgl-tutup').value,
                     logo: this.tempLogo || this.config.logo,
-                    certificateImage: this.tempCert || this.config.certificateImage || '',
+                    certificateImage: this.tempCert || this.config.certificateImage || CERT_FALLBACK,
                     kuota: {
                         Zonasi: Number(document.getElementById('set-kuota-zonasi').value) || 0,
                         Prestasi: Number(document.getElementById('set-kuota-prestasi').value) || 0,
@@ -1532,6 +1538,19 @@
             }
 
             openCertificateModal() {
+                const modalImg = document.getElementById('modal-cert-image');
+                const s = this.config;
+                const certSrc = (s.certificateImage && s.certificateImage.trim() !== '')
+                    ? s.certificateImage
+                    : CERT_FALLBACK;
+                if (modalImg) {
+                    modalImg.src = certSrc;
+                    modalImg.classList.remove('hidden');
+                    modalImg.onerror = () => {
+                        modalImg.onerror = null;
+                        modalImg.src = CERT_FALLBACK;
+                    };
+                }
                 document.getElementById('certificate-modal').classList.remove('hidden');
                 document.getElementById('certificate-modal').classList.add('flex');
             }
@@ -1641,6 +1660,7 @@
                         if (Array.isArray(data.applicants)) this.applicants = data.applicants;
                         if (data.visitors) this.visitors = data.visitors;
                         if (Array.isArray(data.auditLogs)) this.auditLogs = data.auditLogs;
+                        if (!this.config.certificateImage) this.config.certificateImage = CERT_FALLBACK;
                         this.persistLocal(); this.renderAll();
                         this.showToast('Backup JSON berhasil dipulihkan!', 'success');
                     } catch (err) { this.showToast('File JSON rusak atau tidak valid.', 'error'); }
